@@ -1,6 +1,6 @@
 # freecad backup stuff
 *.FCBak
-# stl
-*.stl
-# bambu files to print
-*.3mf
+# stl of older revisions
+prevRev/*.stl
+# bambu files to print of older revisions
+prevRev/*.3mf
