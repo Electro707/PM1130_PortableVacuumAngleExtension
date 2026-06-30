@@ -1,0 +1,6 @@
+# freecad backup stuff
+*.FCBak
+# stl
+*.stl
+# bambu files to print
+*.3mf
